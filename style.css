@@ -68,7 +68,6 @@ body{
     width:100%;
     max-width:520px;
 
-    backdrop-filter:blur(2px);
 }
 
 .badge{
